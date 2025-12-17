@@ -1,0 +1,94 @@
+:root {
+  --accent: hsl(121, 98%, 36%);
+}
+
+.oma {
+  font-family: 'stack sans notch', sans-serif;
+  margin: 1px;
+}
+
+/* Base */
+body {
+  background-color: black;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Pixelify Sans', sans-serif;
+  font-weight: 600;
+  color: #333;
+}
+
+#data-container li:hover {
+    background-color: #ffdd9e;
+    transition: 0.3s;
+    cursor: default;
+}
+
+/* Navbar */
+.navbar {
+  backdrop-filter: blur(10px);
+  font-family: 'Pixelify Sans', sans-serif;
+}
+
+.brand {
+  font-weight: 600;
+  letter-spacing: 0.05em;
+}
+
+/* Cards */
+.card {
+  border: none;
+  border-radius: 1.25rem;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.06);
+}
+
+/* Accent utilities */
+.btn-accent {
+  background-color: var(--accent);
+  color: #fff;
+}
+
+.btn-accent:hover {
+  opacity: 0.9;
+}
+
+.badge-accent {
+  background-color: var(--accent);
+}
+
+/* Footer */
+footer {
+  font-size: 0.85rem;
+  color: #6c757d;
+}
+
+/* Phone */
+@media (max-width: 575.98px) {
+  body { font-size: 14px;}
+  .card { padding: 1rem; }
+  .logo-img {
+    display: none !important;
+  }
+  .navbar {
+    padding-left: 15px;
+  }
+
+}
+
+/* Tablet */
+@media (min-width: 576px) and (max-width: 991.98px) {
+  body { font-size: 16px; }
+  .card { padding: 1.5rem; }
+}
+
+/* Desktop */
+@media (min-width: 992px) {
+  body { font-size: 18px; }
+  .oma { padding-left: 10px;}
+  .card { padding: 2rem; }
+}
